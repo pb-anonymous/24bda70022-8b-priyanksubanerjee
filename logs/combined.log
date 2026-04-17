@@ -1,0 +1,4 @@
+2026-04-17 12:13:43 [info]: MongoDB Connection Successful
+2026-04-17 12:13:43 [info]: ✅ Server running on http://localhost:5000
+2026-04-17 12:13:47 [info]: GET / | 200 | 66ms
+2026-04-17 12:13:47 [warn]: GET /favicon.ico | 404 | 34ms
